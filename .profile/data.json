@@ -1,0 +1,578 @@
+{
+ "key": "5f0a8188",
+ "stars": 24,
+ "contributions": 490,
+ "repos": 39,
+ "followers": 2,
+ "languages": [
+  [
+   "C++",
+   32841879
+  ],
+  [
+   "C",
+   7351980
+  ],
+  [
+   "JavaScript",
+   2273445
+  ],
+  [
+   "Rust",
+   1942793
+  ],
+  [
+   "Python",
+   1794587
+  ],
+  [
+   "QML",
+   995291
+  ],
+  [
+   "Objective-C++",
+   888801
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": true
+   },
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "longest": 9
+ },
+ "pins": [
+  {
+   "name": "WynlandOS",
+   "url": "https://github.com/RedArtem39/WynlandOS",
+   "text": "An x86_64 OS from scratch — own UEFI bootloader, kernel, init and Qt Quick GPU desktop — running real Linux software unmodified: WebKit (YouTube plays), GStreamer, Qt 6, Python 3.14, fish, GNU coreutils",
+   "fork": false,
+   "stars": 3,
+   "language": "C",
+   "topics": [
+    "kernel",
+    "operating-system",
+    "osdev",
+    "qml",
+    "qt6",
+    "uefi",
+    "webkit",
+    "x86-64"
+   ]
+  },
+  {
+   "name": "Castilia",
+   "url": "https://github.com/RedArtem39/Castilia",
+   "text": "Portable browser engine for WynlandOS and other operating systems",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "cinema-server",
+   "url": "https://github.com/RedArtem39/cinema-server",
+   "text": "Self-hosted anime/movie streaming server: WebTorrent + multi-source search (AniList, AniLibria, Shikimori, Nyaa)",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "efir-releases",
+   "url": "https://github.com/RedArtem39/efir-releases",
+   "text": "Эфир — мессенджер для своей компании. Установщики для Windows.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "PocketSSH",
+   "url": "https://github.com/RedArtem39/PocketSSH",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "rift-proxy",
+   "url": "https://github.com/RedArtem39/rift-proxy",
+   "text": "Rift - High Performance Zero-Dependency C++20 Proxy Service & Smart Traffic Routing Engine for Windows",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "WynlandOS",
+   "url": "https://github.com/RedArtem39/WynlandOS",
+   "text": "An x86_64 OS from scratch — own UEFI bootloader, kernel, init and Qt Quick GPU desktop — running real Linux software unmodified: WebKit (YouTube plays), GStreamer, Qt 6, Python 3.14, fish, GNU coreutils",
+   "fork": false,
+   "stars": 3,
+   "language": "C",
+   "topics": [
+    "kernel",
+    "operating-system",
+    "osdev",
+    "qml",
+    "qt6",
+    "uefi",
+    "webkit",
+    "x86-64"
+   ]
+  },
+  {
+   "name": "cllear",
+   "url": "https://github.com/RedArtem39/cllear",
+   "text": "Force-delete locked files/folders on Windows, carefully - finds the exact locking process via Restart Manager, confirms, hard-refuses drive roots and system folders.",
+   "fork": false,
+   "stars": 2,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "HexNano",
+   "url": "https://github.com/RedArtem39/HexNano",
+   "text": "HexRedaktorNano",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Zenith",
+   "url": "https://github.com/RedArtem39/Zenith",
+   "text": "DPI evasion for outbound TLS on Windows (WinDivert-based, CC0 public domain)",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "TileWM",
+   "url": "https://github.com/RedArtem39/TileWM",
+   "text": "Tiling window manager for Windows (i3/komorebi-style), Rust, Ctrl+Alt hotkeys",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "market-app",
+   "url": "https://github.com/RedArtem39/market-app",
+   "text": "Кроссплатформенный маркет приложений/драйверов - десктоп-клиент (Tauri) для Windows 11 и Arch Linux",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "market-catalog",
+   "url": "https://github.com/RedArtem39/market-catalog",
+   "text": "Каталог приложений/драйверов для кроссплатформенного маркета (Windows + Arch Linux)",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "godot-lumen",
+   "url": "https://github.com/RedArtem39/godot-lumen",
+   "text": "Kinetic typography & 3D title engine module for Godot 4.7 — per-glyph text animation, 3D titles, presets, MCP server, AI mesh pipeline.",
+   "fork": false,
+   "stars": 1,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "vscaler",
+   "url": "https://github.com/RedArtem39/vscaler",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "OpenSubtitles",
+   "url": "https://github.com/RedArtem39/OpenSubtitles",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "vdisk",
+   "url": "https://github.com/RedArtem39/vdisk",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "TelegramMod",
+   "url": "https://github.com/RedArtem39/TelegramMod",
+   "text": "Personal Telegram Desktop fork: RedGram Python plugin system + configurable uncapped screen-share quality",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "tdesktop-cmake",
+   "url": "https://github.com/RedArtem39/tdesktop-cmake",
+   "text": "TelegramMod fork of desktop-app/cmake - vendors pybind11 and CPython as external deps for the Python plugin system",
+   "fork": false,
+   "stars": 1,
+   "language": "CMake",
+   "topics": []
+  },
+  {
+   "name": "lib_base",
+   "url": "https://github.com/RedArtem39/lib_base",
+   "text": "TelegramMod fork of desktop-app/lib_base - loosens DLL search to include app dir for dynamically loaded libraries",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "tgcalls",
+   "url": "https://github.com/RedArtem39/tgcalls",
+   "text": "TelegramMod fork of TelegramMessenger/tgcalls - adds configurable screen-share capture resolution/fps/bitrate",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "slip",
+   "url": "https://github.com/RedArtem39/slip",
+   "text": "Keep your Windows PC awake without keeping the monitor on. Optional Telegram remote control.",
+   "fork": false,
+   "stars": 1,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "NauriKit",
+   "url": "https://github.com/RedArtem39/NauriKit",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "OpenEarth",
+   "url": "https://github.com/RedArtem39/OpenEarth",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "axon",
+   "url": "https://github.com/RedArtem39/axon",
+   "text": "CLI",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Vimith",
+   "url": "https://github.com/RedArtem39/Vimith",
+   "text": "Vimith is Vim but have more function",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "blackhole-lib",
+   "url": "https://github.com/RedArtem39/blackhole-lib",
+   "text": "Realtime raymarched black hole renderer for C and C++ (Vulkan): lensing, volumetric accretion disk, presets, PNG/wallpaper and window output",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": [
+    "black-hole",
+    "c",
+    "cpp",
+    "graphics",
+    "raymarching",
+    "shader",
+    "vulkan",
+    "wallpaper"
+   ]
+  },
+  {
+   "name": "xvlet-shell",
+   "url": "https://github.com/RedArtem39/xvlet-shell",
+   "text": "xvlet -- a Material 3 Expressive desktop shell (Quickshell/QML)",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "RedArtem39",
+   "url": "https://github.com/RedArtem39/RedArtem39",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "resonance",
+   "url": "https://github.com/RedArtem39/resonance",
+   "text": "Offline music player in Material 3 Expressive style: 10-band EQ, word-by-word synced lyrics, YouTube search & download. Vibe-coded with Claude.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Castilia",
+   "url": "https://github.com/RedArtem39/Castilia",
+   "text": "Portable browser engine for WynlandOS and other operating systems",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "RedArtem39.github.io",
+   "url": "https://github.com/RedArtem39/RedArtem39.github.io",
+   "text": "Portfolio of systems, native apps, and infrastructure projects",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "ary",
+   "url": "https://github.com/RedArtem39/ary",
+   "text": "One-shot Windows elevation in the current terminal",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "efir-releases",
+   "url": "https://github.com/RedArtem39/efir-releases",
+   "text": "Эфир — мессенджер для своей компании. Установщики для Windows.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "PocketSSH",
+   "url": "https://github.com/RedArtem39/PocketSSH",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "OmniConvert",
+   "url": "https://github.com/RedArtem39/OmniConvert",
+   "text": "Native Android video & photo converter without ads (Kotlin, Jetpack Compose, Material You)",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "cinema-android",
+   "url": "https://github.com/RedArtem39/cinema-android",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "pos-cashier",
+   "url": "https://github.com/RedArtem39/pos-cashier",
+   "text": "Касса-симулятор магазина: JavaFX + H2, поведенческие покупатели, репутация, склад",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Zen",
+   "url": "https://github.com/RedArtem39/Zen",
+   "text": "Modular C++17 software protection framework, bytecode virtual machine (ZenVM), and binary packer CLI for Windows",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "rift-proxy",
+   "url": "https://github.com/RedArtem39/rift-proxy",
+   "text": "Rift - High Performance Zero-Dependency C++20 Proxy Service & Smart Traffic Routing Engine for Windows",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "portex",
+   "url": "https://github.com/RedArtem39/portex",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "dnsbox",
+   "url": "https://github.com/RedArtem39/dnsbox",
+   "text": "Self-hosted authoritative DNS server with built-in domain registry, REST API, CLI, web hosting and self-hosted DynDNS",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "NCL-FW-Non-Commercial-Freeware-License",
+   "url": "https://github.com/RedArtem39/NCL-FW-Non-Commercial-Freeware-License",
+   "text": "NCL-FW (Non-Commercial Freeware License): free to use, copy, modify & share for non-commercial purposes. Commercial use prohibited without written permission. See LICENSE.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "cinema-server",
+   "url": "https://github.com/RedArtem39/cinema-server",
+   "text": "Self-hosted anime/movie streaming server: WebTorrent + multi-source search (AniList, AniLibria, Shikimori, Nyaa)",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "partman",
+   "url": "https://github.com/RedArtem39/partman",
+   "text": "A from-scratch Windows MBR/GPT partition manager (raw \\.\\PhysicalDriveN, C/WinAPI, self-elevating, CC0)",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  }
+ ]
+}

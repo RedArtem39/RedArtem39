@@ -1,67 +1,25 @@
-<p align="center">
-  <img src="./assets/banner.png" alt="Red_Artem39 — systems, browsers, interfaces" width="100%">
-</p>
+<div align="center">
 
-<p align="center">
-  <b>WynlandOS · Castilia · Resonance</b><br>
-  <a href="https://t.me/Red_Artem39">Telegram</a> · <a href="https://github.com/RedArtem39">GitHub</a><br>
-  <a href="#русский">Русский</a> · <a href="#english">English</a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Red_Artem39"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="32.930%" alt=""></picture><a href="https://t.me/Red_Artem39"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.122%" alt="telegram"></picture></a><a href="https://github.com/RedArtem39"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="16.014%" alt="github"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="32.930%" alt=""></picture>
 
-## Русский
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-Больше всего времени уходит на **WynlandOS**: x86_64-ОС с нуля. Свой UEFI-загрузчик, ядро, init и рабочий стол на Qt Quick. Она запускает бинарники Ubuntu и Debian без пересборки.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-Кроме неё: **Castilia** (браузерный движок), **Resonance** (офлайн-плеер) и ещё несколько небольших проектов.
+<a href="https://github.com/RedArtem39/WynlandOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-wynlandos-dark.svg"><img src="assets/project-wynlandos-light.svg" width="49%" alt="WynlandOS"></picture></a>&nbsp;<a href="https://github.com/RedArtem39/Castilia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-castilia-dark.svg"><img src="assets/project-castilia-light.svg" width="49%" alt="Castilia"></picture></a>
 
-### Проекты
+<a href="https://github.com/RedArtem39/resonance"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-resonance-dark.svg"><img src="assets/project-resonance-light.svg" width="49%" alt="resonance"></picture></a>&nbsp;<a href="https://github.com/RedArtem39/rift-proxy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rift-proxy-dark.svg"><img src="assets/project-rift-proxy-light.svg" width="49%" alt="rift-proxy"></picture></a>
 
-| Проект | Что это | Стек / платформа |
-| :--- | :--- | :--- |
-| **[WynlandOS](https://github.com/RedArtem39/WynlandOS)** | x86_64 ОС с нуля: свой UEFI-загрузчик, ядро, init и Qt Quick-десктоп | `C` `Qt/QML` |
-| **[Castilia](https://github.com/RedArtem39/Castilia)** | Браузерный движок на Rust для WynlandOS и других ОС | `Rust` |
-| **[Resonance](https://github.com/RedArtem39/resonance)** | Офлайн-плеер: Material 3 Expressive, 10-полосный EQ, пословные тексты | `JavaScript` `Electron` |
-| **[cinema-server](https://github.com/RedArtem39/cinema-server)** | Сервер для аниме и фильмов: WebTorrent + поиск по нескольким источникам | `JavaScript` |
-| **[rift-proxy](https://github.com/RedArtem39/rift-proxy)** | Прокси и маршрутизация трафика для Windows на C++20, без зависимостей | `C++20` |
-| **[Efir](https://github.com/RedArtem39/efir-releases)** | Мессенджер для команды. Сборки под Windows | `Windows` |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-Ещё: **[PocketSSH](https://github.com/RedArtem39/PocketSSH)** — SSH-клиент на Kotlin. [Все репозитории →](https://github.com/RedArtem39?tab=repositories)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-### Стек
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-`C` `C++20` `Rust` `JavaScript` `Kotlin` `Qt 6 / QML` `Electron` `Linux` `UEFI` `Web Audio`
+<a href="https://t.me/Red_Artem39"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="Telegram"></picture></a>&nbsp;&nbsp;<a href="https://github.com/RedArtem39?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
 
-### Telegram
+<a href="https://metawka.github.io/expressive-profile/?from=RedArtem39"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-Я в Telegram: [@Red_Artem39](https://t.me/Red_Artem39).
-
----
-
-## English
-
-Most of my time goes into **WynlandOS**: an x86_64 OS from scratch. Custom UEFI bootloader, kernel, init, and a Qt Quick desktop. It runs Ubuntu and Debian binaries without rebuilding them.
-
-Also: **Castilia** (browser engine), **Resonance** (offline music player), and a few smaller projects.
-
-### Projects
-
-| Project | What it is | Stack / platform |
-| :--- | :--- | :--- |
-| **[WynlandOS](https://github.com/RedArtem39/WynlandOS)** | An x86_64 OS from scratch: custom UEFI bootloader, kernel, init, Qt Quick desktop | `C` `Qt/QML` |
-| **[Castilia](https://github.com/RedArtem39/Castilia)** | A browser engine in Rust for WynlandOS and other systems | `Rust` |
-| **[Resonance](https://github.com/RedArtem39/resonance)** | Offline music player: Material 3 Expressive, 10-band EQ, synced lyrics | `JavaScript` `Electron` |
-| **[cinema-server](https://github.com/RedArtem39/cinema-server)** | Self-hosted anime and movie server: WebTorrent + multi-source search | `JavaScript` |
-| **[rift-proxy](https://github.com/RedArtem39/rift-proxy)** | Proxy and traffic routing for Windows in C++20, no dependencies | `C++20` |
-| **[Efir](https://github.com/RedArtem39/efir-releases)** | Messenger for a private team. Windows builds | `Windows` |
-
-More: **[PocketSSH](https://github.com/RedArtem39/PocketSSH)** — an SSH client in Kotlin. [All repositories →](https://github.com/RedArtem39?tab=repositories)
-
-### Stack
-
-`C` `C++20` `Rust` `JavaScript` `Kotlin` `Qt 6 / QML` `Electron` `Linux` `UEFI` `Web Audio`
-
-### Telegram
-
-I'm on Telegram: [@Red_Artem39](https://t.me/Red_Artem39).
+</div>

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "login": "RedArtem39",
+  "seed": "#C0392B",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": ["hero", "socials", "about", "stack", "projects", "stats", "streak", "wave", "buttons"],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Red_Artem39",
+    "subtitle": "I build operating systems, browser engines and desktop tools.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      { "icon": "terminal", "label": "Systems · C / C++ / Rust" },
+      { "icon": "code", "label": "Linux · Windows · Android" }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      { "icon": "deployed_code", "label": "WynlandOS: an x86_64 OS from scratch" },
+      { "icon": "language", "label": "Castilia: a browser engine in Rust" },
+      { "icon": "palette", "label": "Into Material 3 Expressive interfaces" }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          { "icon": "brand:c", "label": "C" },
+          { "icon": "brand:cplusplus", "label": "C++20" },
+          { "icon": "brand:rust", "label": "Rust" },
+          { "icon": "brand:kotlin", "label": "Kotlin" },
+          { "icon": "brand:javascript", "label": "JavaScript" }
+        ]
+      },
+      {
+        "title": "Platforms & tools",
+        "items": [
+          { "icon": "brand:linux", "label": "Linux" },
+          { "icon": "brand:qt", "label": "Qt / QML" },
+          { "icon": "brand:electron", "label": "Electron" },
+          { "icon": "brand:android", "label": "Android" },
+          { "icon": "brand:git", "label": "Git" }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": ["WynlandOS", "Castilia", "resonance", "rift-proxy"],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      { "icon": "brand:telegram", "url": "https://t.me/Red_Artem39" },
+      { "icon": "brand:github", "url": "https://github.com/RedArtem39" }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      { "icon": "arrow_outward", "label": "Telegram", "url": "https://t.me/Red_Artem39", "style": "filled" },
+      { "icon": "book_2", "label": "All repositories", "url": "https://github.com/RedArtem39?tab=repositories", "style": "tonal" }
+    ]
+  }
+}
