@@ -1,21 +1,21 @@
 {
- "key": "a84a4ca2",
+ "key": "4aae7a51",
  "stars": 24,
- "contributions": 492,
- "repos": 39,
+ "contributions": 493,
+ "repos": 40,
  "followers": 2,
  "languages": [
   [
    "C++",
-   32841879
+   33313162
   ],
   [
    "C",
-   7351980
+   7361764
   ],
   [
    "Rust",
-   1942793
+   2041285
   ],
   [
    "Python",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 17,
     "today": true
    },
@@ -140,7 +140,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 9
  },
  "pins": [
@@ -395,6 +395,15 @@
    "text": "Vimith is Vim but have more function",
    "fork": false,
    "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "m3gui",
+   "url": "https://github.com/RedArtem39/m3gui",
+   "text": "Material 3 Expressive GUI framework: C++20 core, safe Rust API, own renderer (Wayland)",
+   "fork": false,
+   "stars": 0,
    "language": "C++",
    "topics": []
   },
