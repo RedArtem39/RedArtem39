@@ -1,33 +1,33 @@
 {
- "key": "966ce59d",
+ "key": "b84323bd",
  "stars": 24,
- "contributions": 528,
- "repos": 41,
+ "contributions": 560,
+ "repos": 42,
  "followers": 2,
  "languages": [
   [
    "C++",
-   33996226
+   34555011
   ],
   [
    "C",
-   7371098
-  ],
-  [
-   "Rust",
-   2041285
-  ],
-  [
-   "Python",
-   1473391
-  ],
-  [
-   "JavaScript",
-   1069162
+   7372140
   ],
   [
    "QML",
-   995291
+   7231866
+  ],
+  [
+   "Rust",
+   2127599
+  ],
+  [
+   "Python",
+   1791314
+  ],
+  [
+   "JavaScript",
+   1540480
   ],
   [
    "Objective-C++",
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 16,
+    "c": 48,
     "day": 18,
     "today": true
    },
@@ -400,6 +400,15 @@
    "fork": false,
    "stars": 1,
    "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "pier",
+   "url": "https://github.com/RedArtem39/pier",
+   "text": "Serpantinum (Quickshell) running as a Windows 11 shell: C++/Qt host, lock screen, installer in Rust",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
    "topics": []
   },
   {
