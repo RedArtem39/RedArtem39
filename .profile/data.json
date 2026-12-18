@@ -1,17 +1,17 @@
 {
- "key": "fc8b8812",
+ "key": "966ce59d",
  "stars": 24,
- "contributions": 493,
- "repos": 40,
+ "contributions": 528,
+ "repos": 41,
  "followers": 2,
  "languages": [
   [
    "C++",
-   33313162
+   33996226
   ],
   [
    "C",
-   7361764
+   7371098
   ],
   [
    "Rust",
@@ -19,11 +19,11 @@
   ],
   [
    "Python",
-   1468242
+   1473391
   ],
   [
    "JavaScript",
-   1063870
+   1069162
   ],
   [
    "QML",
@@ -126,17 +126,17 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 17,
     "day": 16,
     "today": false
    },
    {
-    "c": 1,
+    "c": 4,
     "day": 17,
     "today": false
    },
    {
-    "c": 0,
+    "c": 16,
     "day": 18,
     "today": true
    },
@@ -144,7 +144,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 9
  },
  "pins": [
@@ -399,6 +399,15 @@
    "text": "Vimith is Vim but have more function",
    "fork": false,
    "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "dwmx",
+   "url": "https://github.com/RedArtem39/dwmx",
+   "text": "Wobbly windows, genie minimize and Dual Kawase blur for the Windows 11 compositor (DWM)",
+   "fork": false,
+   "stars": 0,
    "language": "C++",
    "topics": []
   },
