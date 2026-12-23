@@ -1,13 +1,13 @@
 {
- "key": "2af59014",
+ "key": "d6245a12",
  "stars": 24,
- "contributions": 560,
- "repos": 42,
+ "contributions": 568,
+ "repos": 43,
  "followers": 2,
  "languages": [
   [
    "C++",
-   34555011
+   34566830
   ],
   [
    "C",
@@ -15,15 +15,15 @@
   ],
   [
    "QML",
-   7231866
+   7232193
   ],
   [
    "Rust",
-   2127599
+   2461264
   ],
   [
    "Python",
-   1791314
+   1804069
   ],
   [
    "JavaScript",
@@ -121,12 +121,12 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 22,
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 23,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 9
  },
  "pins": [
@@ -393,6 +393,23 @@
    "stars": 1,
    "language": "C++",
    "topics": []
+  },
+  {
+   "name": "iskra",
+   "url": "https://github.com/RedArtem39/iskra",
+   "text": "Терминал для Windows на Rust: D3D11, шейдеры, Sixel и Kitty, dual Kawase",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "conpty",
+    "direct3d11",
+    "rust",
+    "shaders",
+    "terminal",
+    "terminal-emulator",
+    "windows"
+   ]
   },
   {
    "name": "pier",
