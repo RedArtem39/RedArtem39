@@ -1,5 +1,5 @@
 {
- "key": "6277af6e",
+ "key": "341141e4",
  "stars": 24,
  "contributions": 622,
  "repos": 44,
@@ -19,7 +19,7 @@
   ],
   [
    "Rust",
-   2968221
+   3011883
   ],
   [
    "Python",
@@ -27,7 +27,7 @@
   ],
   [
    "JavaScript",
-   1544996
+   1555460
   ],
   [
    "Objective-C++",
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 5,
+  "current": 0,
   "longest": 9
  },
  "pins": [
