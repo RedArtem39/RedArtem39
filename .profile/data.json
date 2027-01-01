@@ -1,17 +1,17 @@
 {
- "key": "36246185",
+ "key": "ee5b9604",
  "stars": 24,
- "contributions": 622,
- "repos": 44,
+ "contributions": 631,
+ "repos": 45,
  "followers": 2,
  "languages": [
   [
    "C++",
-   34648206
+   34649715
   ],
   [
    "C",
-   7877212
+   8143225
   ],
   [
    "QML",
@@ -19,15 +19,15 @@
   ],
   [
    "Rust",
-   3923406
+   4229025
   ],
   [
    "Python",
-   1865998
+   1884624
   ],
   [
    "JavaScript",
-   1554136
+   1560008
   ],
   [
    "Objective-C++",
@@ -131,12 +131,12 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 31,
     "today": false
    },
    {
-    "c": 0,
+    "c": 8,
     "day": 1,
     "today": true
    },
@@ -144,7 +144,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 9
  },
  "pins": [
@@ -400,6 +400,15 @@
    "fork": false,
    "stars": 1,
    "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "ytt",
+   "url": "https://github.com/RedArtem39/ytt",
+   "text": "YouTube в терминале: TUI с мышью, видео через Kitty graphics, блоки или ASCII",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
    "topics": []
   },
   {
