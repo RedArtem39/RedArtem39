@@ -1,21 +1,21 @@
 {
- "key": "a038a3c5",
+ "key": "5f428713",
  "stars": 24,
- "contributions": 631,
- "repos": 45,
+ "contributions": 662,
+ "repos": 46,
  "followers": 2,
  "languages": [
   [
    "C++",
-   34649715
+   35297085
   ],
   [
    "C",
-   8143225
+   8144980
   ],
   [
    "QML",
-   7275677
+   7850189
   ],
   [
    "Rust",
@@ -23,11 +23,11 @@
   ],
   [
    "Python",
-   1884624
+   1898249
   ],
   [
    "JavaScript",
-   1560008
+   1565959
   ],
   [
    "Objective-C++",
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 31,
     "day": 2,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 9
  },
  "pins": [
@@ -403,6 +403,15 @@
    "text": "Vimith is Vim but have more function",
    "fork": false,
    "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Slopik",
+   "url": "https://github.com/RedArtem39/Slopik",
+   "text": "Неофициальный клиент Telegram для Windows и Android: C++, Qt Quick, Material 3 Expressive",
+   "fork": false,
+   "stars": 0,
    "language": "C++",
    "topics": []
   },
